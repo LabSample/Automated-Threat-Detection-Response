@@ -156,4 +156,4 @@ Follow these steps to replicate the project environment.
 This project was created and documented by **Aditya Agarwal**.
 
   * **LinkedIn:** [linkedin.com/in/adityaagarwal05](https://www.google.com/search?q=https://linkedin.com/in/adityaagarwal05)
-  * **GitHub:** [github.com/LabSample](https://www.google.com/search?q=https://github.com/LabSample)
+  * **GitHub:** [github.com/LabSample](https://www.google.com/search?q=https://github.com/labsample)
